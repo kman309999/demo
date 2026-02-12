@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Charlotte's Web - Preview</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+            background: #f0f0f0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .device-frame {
+            width: 390px;
+            height: 844px;
+            background: #000;
+            border-radius: 50px;
+            padding: 12px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+            position: relative;
+        }
+
+        .notch {
+            position: absolute;
+            top: 12px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 150px;
+            height: 30px;
+            background: #000;
+            border-radius: 0 0 20px 20px;
+            z-index: 10;
+        }
+
+        .screen {
+            width: 100%;
+            height: 100%;
+            background: #F7F2E9;
+            border-radius: 40px;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .navigation-bar {
+            background: #F7F2E9;
+            height: 88px;
+            display: flex;
+            align-items: flex-end;
+            justify-content: center;
+            padding-bottom: 12px;
+            border-bottom: 0.5px solid rgba(33, 26, 20, 0.1);
+        }
+
+        .nav-title {
+            color: #211A14;
+            font-size: 17px;
+            font-weight: 600;
+            letter-spacing: -0.4px;
+        }
+
+        .content {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 32px;
+        }
+
+        .title {
+            color: #211A14;
+            font-size: 36px;
+            font-weight: 600;
+            text-align: center;
+            margin-bottom: 20px;
+            letter-spacing: -0.5px;
+        }
+
+        .description {
+            color: #73685F;
+            font-size: 17px;
+            text-align: center;
+            line-height: 1.5;
+            margin-bottom: 40px;
+            max-width: 300px;
+        }
+
+        .button {
+            background: #D17349;
+            color: white;
+            font-size: 17px;
+            font-weight: 500;
+            padding: 14px 0;
+            width: 180px;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: opacity 0.2s;
+            letter-spacing: -0.3px;
+        }
+
+        .button:hover {
+            opacity: 0.9;
+        }
+
+        .button:active {
+            opacity: 0.8;
+        }
+
+        .color-palette {
+            margin-top: 40px;
+            text-align: center;
+        }
+
+        .color-palette h3 {
+            color: #211A14;
+            font-size: 20px;
+            margin-bottom: 20px;
+        }
+
+        .colors {
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .color-swatch {
+            text-align: center;
+        }
+
+        .swatch {
+            width: 80px;
+            height: 80px;
+            border-radius: 12px;
+            margin-bottom: 8px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        }
+
+        .swatch-label {
+            font-size: 12px;
+            color: #211A14;
+            font-weight: 500;
+        }
+
+        .swatch-hex {
+            font-size: 11px;
+            color: #73685F;
+            font-family: 'Courier New', monospace;
+        }
+
+        .bg-beige { background: #F7F2E9; }
+        .bg-orange { background: #D17349; }
+        .bg-text { background: #211A14; }
+        .bg-secondary { background: #73685F; }
+    </style>
+</head>
+<body>
+    <div>
+        <div class="device-frame">
+            <div class="notch"></div>
+            <div class="screen">
+                <div class="navigation-bar">
+                    <span class="nav-title">Charlotte's Web</span>
+                </div>
+                <div class="content">
+                    <h1 class="title">Charlotte's Web</h1>
+                    <p class="description">A clean, modern iOS app with Claude's signature design aesthetic</p>
+                    <button class="button">Get Started</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="color-palette">
+            <h3>Claude Theme Color Palette</h3>
+            <div class="colors">
+                <div class="color-swatch">
+                    <div class="swatch bg-beige"></div>
+                    <div class="swatch-label">Background</div>
+                    <div class="swatch-hex">#F7F2E9</div>
+                </div>
+                <div class="color-swatch">
+                    <div class="swatch bg-orange"></div>
+                    <div class="swatch-label">Claude Orange</div>
+                    <div class="swatch-hex">#D17349</div>
+                </div>
+                <div class="color-swatch">
+                    <div class="swatch bg-text"></div>
+                    <div class="swatch-label">Primary Text</div>
+                    <div class="swatch-hex">#211A14</div>
+                </div>
+                <div class="color-swatch">
+                    <div class="swatch bg-secondary"></div>
+                    <div class="swatch-label">Secondary Text</div>
+                    <div class="swatch-hex">#73685F</div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
