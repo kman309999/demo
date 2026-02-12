@@ -7,6 +7,18 @@ class SceneDelegate: UIResponder, UIWindowSceneDelegate {
     func scene(_ scene: UIScene, willConnectTo session: UISceneSession, options connectionOptions: UIScene.ConnectionOptions) {
         guard let windowScene = (scene as? UIWindowScene) else { return }
 
+        // Configure Claude theme navigation bar appearance
+        let appearance = UINavigationBarAppearance()
+        appearance.configureWithOpaqueBackground()
+        appearance.backgroundColor = UIColor(red: 0.97, green: 0.95, blue: 0.91, alpha: 1.0)
+        appearance.titleTextAttributes = [
+            .foregroundColor: UIColor(red: 0.13, green: 0.10, blue: 0.08, alpha: 1.0)
+        ]
+        appearance.shadowColor = .clear
+
+        UINavigationBar.appearance().standardAppearance = appearance
+        UINavigationBar.appearance().scrollEdgeAppearance = appearance
+
         window = UIWindow(windowScene: windowScene)
         let viewController = ViewController()
         let navigationController = UINavigationController(rootViewController: viewController)
