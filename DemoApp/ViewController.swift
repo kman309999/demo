@@ -15,7 +15,7 @@ class ViewController: UIViewController {
 
     private let titleLabel: UILabel = {
         let label = UILabel()
-        label.text = "Demo App"
+        label.text = "Charlotte's Web"
         label.font = UIFont.systemFont(ofSize: 36, weight: .semibold)
         label.textAlignment = .center
         label.textColor = .claudeText
@@ -56,7 +56,7 @@ class ViewController: UIViewController {
     // MARK: - Setup
 
     private func setupUI() {
-        title = "Home"
+        title = "Charlotte's Web"
         view.backgroundColor = .claudeBackground
 
         // Configure navigation bar with Claude theme

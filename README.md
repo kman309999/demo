@@ -1,9 +1,10 @@
-# Demo iOS App
+# Charlotte's Web
 
-A modern iOS application built with Swift and UIKit, featuring a clean architecture and comprehensive testing setup.
+A modern iOS application built with Swift and UIKit, featuring Claude's signature design aesthetic and a clean architecture.
 
 ## Features
 
+- **Claude Theme Design**: Warm beige aesthetic with signature orange accents
 - **Modern Swift UI**: Programmatic UI using UIKit with Auto Layout
 - **Scene-based Architecture**: Multi-window support using SceneDelegate
 - **Clean Code**: Well-organized project structure following iOS best practices
